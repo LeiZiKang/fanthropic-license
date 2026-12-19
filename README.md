@@ -17,6 +17,15 @@ Choose the edition that matches how hard you want to draw the line for downstrea
 | **Strict (Default)** | [`templates/LICENSE-STRICT.txt`](./templates/LICENSE-STRICT.txt) | **Prohibited** | **Prohibited** — No prompts, RAG/context, or Claude Code usage allowed. |
 | **Dev-Friendly** | [`templates/LICENSE-DEV-FRIENDLY.txt`](./templates/LICENSE-DEV-FRIENDLY.txt) | **Prohibited** | **Permitted (Ephemeral Only)** — Allowed for personal reading/dev *only* if data retention & model training are opted out. |
 
+## What It Actually Does (and Doesn't Do)
+
+Let's be real about how software licenses work in the wild:
+
+- **Drops your repo out of compliant training scrapers:** Because this is a custom Source-Available license rather than an OSI-whitelisted one (`MIT`, `Apache-2.0`, `BSD`), GitHub classifies it as `Other`. Dataset pipelines that filter by permissive OSI license whitelists skip `Other` repositories automatically.
+- **Revokes legal permission for Anthropic:** Anthropic, its affiliates, and its models/tools receive zero copyright license to scrape, ingest, train on, fine-tune, evaluate, distill, or internally use your work.
+- **Not a physical firewall:** A `LICENSE` file is a legal instrument, not encryption. It cannot physically stop rogue scrapers that ignore license headers, and whether training AI models on public code constitutes statutory *Fair Use* remains actively contested in court.
+- **Picking Strict vs. Dev-Friendly:** Use **Strict** for standalone apps, personal repos, or statement projects where you want zero Claude/Claude Code contact. Use **Dev-Friendly** for shared libraries and packages you want peers to `import` — so individual developers using Claude or Cursor (with data retention and training opted out) aren't turned into accidental license violators.
+
 ## How to Use
 
 1. **Copy a template to `LICENSE`**
