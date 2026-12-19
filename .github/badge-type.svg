@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="166" height="20" role="img" aria-label="Type: Source-Available">
+  <title>Type: Source-Available</title>
+  <clipPath id="r"><rect width="166" height="20" rx="3" fill="#fff"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="42" height="20" fill="#1C1B19"/>
+    <rect x="42" width="124" height="20" fill="#D97757"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="11">
+    <text x="21" y="14">type</text>
+    <text x="104" y="14" font-weight="bold">source-available</text>
+  </g>
+</svg>
